@@ -1,0 +1,11 @@
+{
+  "watch": ["backend"],
+  "ignore": [
+    "backend/src/temp/*",
+    "backend/src/temp/**",
+    "backend/temp/*",
+    "backend/temp/**",
+    "node_modules",
+    "frontend"
+  ]
+}
